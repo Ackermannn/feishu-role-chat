@@ -1,0 +1,13 @@
+# 凭证 / 运行态：绝不入库
+bots.env
+.tok-*
+sent.log
+*.log
+CURRENT.txt
+line-*.txt
+out*.txt
+gf-*.txt
+gf-last.txt
+relay.env
+# 本地
+.DS_Store
