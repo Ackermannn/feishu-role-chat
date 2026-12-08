@@ -32,7 +32,8 @@ feishu-role-chat/
 │   └── bots.env.example       # 凭证模板：复制到 ~/.config/feishu/bots.env，填 app_id / secret
 ├── docs/
 │   ├── architecture.md        # 技术说明：组件职责、接话时序、三后端降级、随机参数、故障排查
-│   └── deploy-aliyun.md       # 异地（已登录 doubao CLI 的机器）出词部署、实测耗时与排查
+│   ├── deploy-aliyun.md       # 异地（已登录 doubao CLI 的机器）出词部署、实测耗时与排查
+│   └── remote-access.md       # 从外部访问出词服务：入站能力判定 + cloudflared quick tunnel 配方
 ├── personas/
 │   ├── persona-doubao.md      # 豆包：主控视角，被点名才回，元问题归它答
 │   ├── persona-feiyu.md       # 大肥鱼：蓝鲸搭档，傲娇嘴硬心软，自称「本鲸」
@@ -200,3 +201,4 @@ grep -rnE 'app_secret|tenant_access_token|ou_[0-9a-f]{20,}|oc_[0-9a-f]{20,}' . -
 - 角色卡：`personas/`
 - 技术说明（组件、时序、降级链、排查）：`docs/architecture.md`
 - 异地部署：`docs/deploy-aliyun.md`
+- 外部访问出词服务（反向隧道）：`docs/remote-access.md`
